@@ -39,7 +39,7 @@ function removeField(button) {
     const container = document.getElementById("search-fields");
 
     // Keep at least one input field
-    if (container.children.length > 2) {
+    if (container.children.length > 1) {
         button.parentElement.remove();
     } else {
         button.parentElement.getElementById("input").value = "";
