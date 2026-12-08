@@ -196,27 +196,15 @@
                                 align-items-center gap-3 mb-4">
 
                         <div>
-                            <h4 class="fw-bold mb-1">
-                                Optimal Recommendations
-                            </h4>
-
-                            <p class="text-secondary small mb-0">
-                                Your best product combination based on your budget.
-                            </p>
+                            <h4 class="fw-bold mb-1">Optimal Recommendations</h4>
+                            <p class="text-secondary small mb-0">Your best product combination based on your budget.</p>
                         </div>
 
                         <?php if (!empty($_SESSION['totalPrice'])): ?>
-
                             <div class="text-end">
-                                <small class="text-secondary d-block">
-                                    Total Selected Price
-                                </small>
-
-                                <h3 class="fw-bold text-success mb-0">
-                                    ₱<?= number_format($_SESSION['totalPrice'], 2) ?>
-                                </h3>
+                                <small class="text-secondary d-block">Total Selected Price</small>
+                                <h3 class="fw-bold text-success mb-0">₱<?= number_format($_SESSION['totalPrice'], 2) ?></h3>
                             </div>
-
                         <?php endif; ?>
 
                     </div>
@@ -226,20 +214,14 @@
 
                         <div class="mb-4">
 
-                            <small class="text-secondary fw-semibold">
-                                SELECTED PRODUCT TYPES
-                            </small>
+                            <small class="text-secondary fw-semibold">SELECTED PRODUCT TYPES</small>
 
                             <div class="d-flex flex-wrap gap-2 mt-2">
-
                                 <?php foreach ($_SESSION['selectedTypes'] as $item): ?>
-
                                     <span class="badge rounded-pill bg-primary-subtle text-primary px-3 py-2">
                                         <?= htmlspecialchars($item['product_type']) ?>
                                     </span>
-
                                 <?php endforeach; ?>
-
                             </div>
 
                         </div>
@@ -255,10 +237,7 @@
 
                             <div class="text-center py-5">
 
-                                <h5 class="fw-semibold text-secondary">
-                                    No Recommendations Yet
-                                </h5>
-
+                                <h5 class="fw-semibold text-secondary">No Recommendations Yet</h5>
                                 <p class="text-secondary small mb-0">
                                     No valid combination found.
                                     Check your budget and search keywords,
@@ -275,7 +254,6 @@
 
                                     <?php
                                         $rating = (float) $item['product_star_rating'];
-
                                         $ratingClass = match (true) {
                                             $rating > 4 => 'bg-success',
                                             $rating > 3 => 'bg-warning text-dark',
@@ -289,8 +267,7 @@
 
                                             <div class="card-body p-3">
 
-                                                <div class="d-flex justify-content-between
-                                                            align-items-start mb-3">
+                                                <div class="d-flex justify-content-between align-items-start mb-3">
 
                                                     <span class="badge bg-primary-subtle text-primary">
                                                         <?= htmlspecialchars($item['product_type']) ?>
@@ -304,10 +281,7 @@
                                                 </div>
 
                                                 <h5 class="fw-bold mb-1">
-                                                    <a
-                                                        href="platform_redirect.php"
-                                                        class="text-decoration-none text-dark"
-                                                    >
+                                                    <a href="platform_redirect.php" class="text-decoration-none text-dark">
                                                         <?= htmlspecialchars($item['product_name']) ?>
                                                     </a>
                                                 </h5>
